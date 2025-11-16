@@ -1,0 +1,6 @@
+# Archivos de backend
+backend/node_modules/
+backend/.env
+
+# Herramientas locales
+.DS_Store
